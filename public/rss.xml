@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+<title>NextJS Blog</title>
+<link>http://localhost:3000</link>
+<description>Next.js Blog Platform</description>
+
+    <item>
+      <title>My First Blog Post</title>
+      <link>http://localhost:3000/posts/post1</link>
+      <description>This is my first blog post.</description>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+    </item>
+  
+
+    <item>
+      <title>My Second Blog Post</title>
+      <link>http://localhost:3000/posts/post2</link>
+      <description>This is my second blog post.</description>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+    </item>
+  
+
+    <item>
+      <title>My Third Blog Post</title>
+      <link>http://localhost:3000/posts/post3</link>
+      <description>This is my third blog post about Next.js features.</description>
+      <pubDate>Thu, 01 Feb 2024 00:00:00 GMT</pubDate>
+    </item>
+  
+
+    <item>
+      <title>My Fourth Blog Post</title>
+      <link>http://localhost:3000/posts/post4</link>
+      <description>This is my fourth blog post discussing React basics.</description>
+      <pubDate>Fri, 01 Mar 2024 00:00:00 GMT</pubDate>
+    </item>
+  
+
+    <item>
+      <title>My Fifth Blog Post</title>
+      <link>http://localhost:3000/posts/post5</link>
+      <description>This is my fifth blog post covering JavaScript basics.</description>
+      <pubDate>Mon, 01 Apr 2024 00:00:00 GMT</pubDate>
+    </item>
+  
+</channel>
+</rss>

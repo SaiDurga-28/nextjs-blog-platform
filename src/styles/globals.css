@@ -24,3 +24,25 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Light theme */
+html[data-theme="light"] body {
+  background-color: white;
+  color: black;
+}
+
+/* Dark theme */
+html[data-theme="dark"] body {
+  background-color: #121212;
+  color: white;
+}
+
+/* Make links visible in dark mode */
+html[data-theme="dark"] a {
+  color: #4dabf7;
+}
+
+/* Card styling */
+html[data-theme="dark"] div {
+  background-color: #1e1e1e;
+}
